@@ -1,0 +1,8 @@
+{
+  "name": "Remix Nobel Multiple College",
+  "description": "Official portal for Nobel Multiple College, Bardibas, Mahottari, featuring academic programs (BBA, BBS, BCA, +2), notices, events, faculty directory, online admission, gallery, downloads and campus resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
